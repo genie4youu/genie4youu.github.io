@@ -166,6 +166,8 @@ order: 1
 | --- | --- | --- |
 | [기구와 모델](/posts/01-delta-kinematics/) | 01~02 | 역기구학과 순기구학, Simscape Multibody 닫힌 고리 기구 |
 | [관절 제어](/posts/03-delta-joint-control/) | 03 | 시스템 식별, PID 대 ADRC, 다축 동역학 앞먹임 |
+| [감독 제어와 그리핑](/posts/04-delta-supervisor/) | 04~05 | Stateflow 감독 차트와 시나리오 시험, 위치 기반 임피던스와 무충격 전환 |
+| [검증 하네스](/posts/06-delta-coverage-harness/) | 06 | 기록으로 세는 상태와 전이 커버리지 |
 
 ## 🔌 MCP와 MATLAB 연결 — {{ n_mcp }}편
 

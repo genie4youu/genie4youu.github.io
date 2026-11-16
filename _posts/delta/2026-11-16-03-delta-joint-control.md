@@ -13,7 +13,7 @@ image:
 
 > **프로젝트:** [genie4youu/delta_pick_place](https://github.com/genie4youu/delta_pick_place) / MATLAB R2025b, Simscape Multibody, System Identification Toolbox, Control System Toolbox / 확인일 2026-11-16
 > **기준 출처:** [Han, From PID to Active Disturbance Rejection Control, 2009](https://www.semanticscholar.org/paper/From-PID-to-Active-Disturbance-Rejection-Control-Han/e18dbe93dc0c0a3b22559b08fb04d94f481aad3a) · [Gao, Scaling and Bandwidth-Parameterization Based Controller Tuning, 2003](https://www.academia.edu/78433285/Scaling_and_bandwidth_parameterization_based_controller_tuning)
-> **시리즈:** [목차](/posts/00-delta-series/) | 이전 → [02. Simscape Multibody 로 닫힌 고리 기구 짓기](/posts/02-delta-mechanism/) | 다음 → 04. Stateflow 감독 제어기 (준비 중)
+> **시리즈:** [목차](/posts/00-delta-series/) | 이전 → [02. Simscape Multibody 로 닫힌 고리 기구 짓기](/posts/02-delta-mechanism/) | 다음 → [04. Stateflow 감독 제어기 — 순서 제어가 연속 제어와 만나는 곳](/posts/04-delta-supervisor/)
 
 02편의 기구에 모터와 감속기를 붙여 어깨 세 축을 토크로 구동하고, 관절 서보를 만든다. 시스템 식별로 얻은 관절 모델만 보고 PID 와 선형 ADRC 를 같은 대역폭으로 설계해 같은 조건에서 비교했다.
 

@@ -77,6 +77,17 @@
   repo: https://github.com/genie4youu/amr_robot_planning
   resume_note: 점유격자에서 supervisor 까지의 구현 과정
 
+- id: delta
+  name: 델타로봇 픽앤플레이스
+  group: control
+  icon: fa-solid fa-boxes-stacked
+  dirs: [delta]
+  index: /posts/00-delta-series/
+  top_category: 델타로봇
+  blurb: 3자유도 델타로봇이 컨베이어의 부품을 집어 상자에 넣는 셀. 기구학에서 관절 제어, Stateflow 감독 제어기, 임피던스 그리핑, 커버리지 검증까지 쌓는다.
+  repo: https://github.com/genie4youu/delta_pick_place
+  resume_note: 기구학, 관절 서보(PID 대 ADRC), Stateflow 감독 제어, 위치 ↔ 힘 제어 전환, 기록 기반 커버리지
+
 - id: mcp
   name: MCP와 MATLAB 연결
   group: agent

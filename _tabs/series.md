@@ -13,7 +13,7 @@ order: 1
 
 {%- assign n_comm = 0 -%}{%- assign n_rtos = 0 -%}{%- assign n_mp = 0 -%}
 {%- assign n_sf = 0 -%}{%- assign n_sfl = 0 -%}{%- assign n_adrc = 0 -%}{%- assign n_mm = 0 -%}{%- assign n_ma = 0 -%}
-{%- assign n_amr = 0 -%}{%- assign n_mcp = 0 -%}{%- assign n_read = 0 -%}{%- assign n_etc = 0 -%}{%- assign n_orch = 0 -%}{%- assign n_cc = 0 -%}{%- assign n_ag = 0 -%}{%- assign n_git = 0 -%}{%- assign n_onto = 0 -%}
+{%- assign n_amr = 0 -%}{%- assign n_mcp = 0 -%}{%- assign n_read = 0 -%}{%- assign n_etc = 0 -%}{%- assign n_orch = 0 -%}{%- assign n_cc = 0 -%}{%- assign n_ag = 0 -%}{%- assign n_git = 0 -%}{%- assign n_onto = 0 -%}{%- assign n_delta = 0 -%}
 {%- for p in site.posts -%}
   {%- comment -%} 🔴 00 목차 글은 세지 않는다 — landing.html 의 카드 편수와 같은 규약이다. {%- endcomment -%}
   {%- if p.categories contains '목차' -%}{%- continue -%}{%- endif -%}
@@ -26,6 +26,7 @@ order: 1
   {%- elsif p.path contains '_posts/multimode/' -%}{%- assign n_mm = n_mm | plus: 1 -%}
   {%- elsif p.path contains '_posts/multi-axis/' -%}{%- assign n_ma = n_ma | plus: 1 -%}
   {%- elsif p.path contains '_posts/amr/' -%}{%- assign n_amr = n_amr | plus: 1 -%}
+  {%- elsif p.path contains '_posts/delta/' -%}{%- assign n_delta = n_delta | plus: 1 -%}
   {%- elsif p.path contains '_posts/mcp/' -%}{%- assign n_mcp = n_mcp | plus: 1 -%}
   {%- elsif p.path contains '_posts/news/' or p.path contains '_posts/papers/' or p.path contains '_posts/trends/' -%}{%- assign n_read = n_read | plus: 1 -%}
   {%- elsif p.path contains '_posts/orch/' -%}{%- assign n_orch = n_orch | plus: 1 -%}
@@ -156,6 +157,16 @@ order: 1
 | [감독제어와 안전](/posts/15-amr-stateflow-supervisor/) | 15~16 | Stateflow supervisor, 독립 safety gate |
 | [통합과 검증](/posts/17-amr-system-integration/) | 17~20 | 통합 모델, 회귀검증, 배송과 도킹, 회고 |
 
+## 📦 델타로봇 픽앤플레이스 — {{ n_delta }}편
+
+> [**목차 →**](/posts/00-delta-series/) 델타로봇이 컨베이어의 부품을 집어 상자에 넣는 셀을 MATLAB, Simulink, Stateflow, Simscape Multibody 로 만든 프로젝트입니다.
+> 저장소 → [genie4youu/delta_pick_place](https://github.com/genie4youu/delta_pick_place)
+
+| 구간 | 편 | 내용 |
+| --- | --- | --- |
+| [기구와 모델](/posts/01-delta-kinematics/) | 01~02 | 역기구학과 순기구학, Simscape Multibody 닫힌 고리 기구 |
+| [관절 제어](/posts/03-delta-joint-control/) | 03 | 시스템 식별, PID 대 ADRC, 다축 동역학 앞먹임 |
+
 ## 🔌 MCP와 MATLAB 연결 — {{ n_mcp }}편
 
 > [**목차 →**](/posts/00-mcp-series/) AI 에이전트를 MATLAB 에 붙이는 프로토콜과 실무 설정입니다.
@@ -280,6 +291,7 @@ order: 1
 | 모드 전환에서 입력이 튀거나 모드가 떨린다 | [다중 모드 제어 목차](/posts/00-multimode-series/) |
 | 축이 늘수록 동기와 주기가 빠듯하다 | [다축 제어 목차](/posts/00-multiaxis-series/) |
 | 실제로 굴러가는 프로젝트가 보고 싶다 | [AMR 목차](/posts/00-amr-series/) |
+| 순서 제어와 연속 제어가 한 셀에서 맞물리는 것을 보고 싶다 | [델타로봇 픽앤플레이스 목차](/posts/00-delta-series/) |
 | AI 를 MATLAB 에 붙여야 한다 | [MCP와 MATLAB 연결 목차](/posts/00-mcp-series/) |
 | 에이전트가 자꾸 어긋나는데 어디를 고칠지 모르겠다 | [에이전틱 엔지니어링 목차](/posts/00-agentic-series/) |
 | Claude Code 를 어떻게 세팅하는지 보고 싶다 | [Claude Code 세팅 목차](/posts/00-ccsetup-series/) |

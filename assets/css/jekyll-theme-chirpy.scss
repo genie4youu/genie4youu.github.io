@@ -1790,6 +1790,7 @@ $series-light: (
   'ontology': #5b7f6e,
   'multimode': #a0645a,
   'multiaxis': #5f8a9c,
+  'delta': #7a6a4f,
 );
 
 $series-dark: (
@@ -1810,6 +1811,7 @@ $series-dark: (
   'ontology': #658f7b,
   'multimode': #b0776e,
   'multiaxis': #608da0,
+  'delta': #a8946e,
 );
 
 @each $name, $color in $series-light {
